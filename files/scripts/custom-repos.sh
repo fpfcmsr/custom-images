@@ -13,18 +13,18 @@ dnf5 -y remove code
 #dnf config-manager addrepo --from-repofile=https://download.opensuse.org/repositories/home:paul4us/Fedora_43/home:paul4us.repo
 #dnf5 -y install klassy
 
-dnf config-manager addrepo --from-repofile=https://download.opensuse.org/repositories/home:luisbocanegra/Fedora_43/home:luisbocanegra.repo
+dnf config-manager addrepo --from-repofile=https://download.opensuse.org/repositories/home:luisbocanegra/Fedora_45/home:luisbocanegra.repo
 dnf5 -y install plasma-panel-colorizer
 
 #dnf copr enable -y bazzite-org/webapp-manager fedora-43-x86_64
 #dnf copr enable -y jsbillings/netbird fedora-43-x86_64
-dnf copr enable -y bazzite-org/bazzite fedora-43-x86_64
+#dnf copr enable -y bazzite-org/bazzite fedora-43-x86_64
 
-dnf5 -y install steamdeck-kde-presets-desktop # netbird-client webapp-manager
+#dnf5 -y install steamdeck-kde-presets-desktop # netbird-client webapp-manager
 
 #dnf copr disable -y bazzite-org/webapp-manager
 #dnf copr disable -y jsbillings/netbird
-dnf copr disable -y bazzite-org/bazzite
+#dnf copr disable -y bazzite-org/bazzite
 
 dnf copr enable -y kawaiidango/pano-scrobbler
 dnf -y install pano-scrobbler
@@ -38,7 +38,7 @@ dnf copr disable -y kawaiidango/pano-scrobbler
 #dnf makecache
 #dnf -y install --nogpgcheck gram
 
-dnf -y install plasma-bigscreen-wayland plasma-oxygen oxygen-icon-theme fcitx5 fcitx5-qt fcitx5-gtk fcitx5-configtool kcm-fcitx5 fcitx5-lua libime fcitx5-chinese-addons flashrom
+dnf -y install fcitx5 fcitx5-qt fcitx5-gtk fcitx5-configtool kcm-fcitx5 fcitx5-lua libime fcitx5-chinese-addons flashrom
 dnf -y install kontact uxplay kup-backup
 
 #dnf -y swap tuned-ppd power-profiles-daemon
