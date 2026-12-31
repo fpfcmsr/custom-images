@@ -5,16 +5,16 @@ set -euo pipefail
 dnf -y remove switcheroo-control supergfxctl
 
 #dnf5 -y install --nogpgcheck --repofrompath 'terra,https://repos.fyralabs.com/terra$releasever' terra-release
-dnf5 -y config-manager setopt terra.enabled=1
-dnf5 -y install zed vscodium cardwire-gui
-dnf5 -y config-manager setopt terra.enabled=0
+#dnf5 -y config-manager setopt terra.enabled=1
+#dnf5 -y install zed vscodium cardwire-gui
+#dnf5 -y config-manager setopt terra.enabled=0
 dnf5 -y remove code
 
 #dnf config-manager addrepo --from-repofile=https://download.opensuse.org/repositories/home:paul4us/Fedora_43/home:paul4us.repo
 #dnf5 -y install klassy
 
-dnf config-manager addrepo --from-repofile=https://download.opensuse.org/repositories/home:luisbocanegra/Fedora_45/home:luisbocanegra.repo
-dnf5 -y install plasma-panel-colorizer
+#dnf config-manager addrepo --from-repofile=https://download.opensuse.org/repositories/home:luisbocanegra/Fedora_45/home:luisbocanegra.repo
+#dnf5 -y install plasma-panel-colorizer
 
 #dnf copr enable -y bazzite-org/webapp-manager fedora-43-x86_64
 #dnf copr enable -y jsbillings/netbird fedora-43-x86_64
@@ -38,7 +38,7 @@ dnf copr disable -y kawaiidango/pano-scrobbler
 #dnf makecache
 #dnf -y install --nogpgcheck gram
 
-dnf -y install fcitx5 fcitx5-qt fcitx5-gtk fcitx5-configtool kcm-fcitx5 fcitx5-lua libime fcitx5-chinese-addons flashrom
+#dnf -y install fcitx5 fcitx5-qt fcitx5-gtk fcitx5-configtool kcm-fcitx5 fcitx5-lua libime fcitx5-chinese-addons flashrom
 dnf -y install kontact uxplay kup-backup
 
 #dnf -y swap tuned-ppd power-profiles-daemon
